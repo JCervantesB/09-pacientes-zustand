@@ -21,7 +21,7 @@ Este proyecto es una aplicación de seguimiento de pacientes de veterinaria desa
 1. Clona el repositorio.
 2. Navega a la carpeta del proyecto:
    ```bash
-   cd 09_pacientes_zustand
+   cd 09-pacientes-zustand
    ```
 3. Instala las dependencias (se recomienda usar `pnpm` ya que el proyecto incluye archivos de bloqueo de pnpm):
    ```bash
